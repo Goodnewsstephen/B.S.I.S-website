@@ -1,0 +1,8 @@
+{
+  "name": "Bloommng Seed International School",
+  "description": "Website for Bloommng Seed International School located in Port Harcourt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
